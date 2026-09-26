@@ -5,3 +5,5 @@ Welcome to the maptools wiki!
 * Region tools (Web): https://joric.github.io/maptools/regions
 
 There are also standalone scripts you can use.
+
+* Source code: https://github.com/joric/maptools

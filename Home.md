@@ -1,8 +1,8 @@
 Welcome to the maptools wiki!
 
 
-* Remapping tools (Web): https://joric.github.io/maptools/remap
-* Region tools (Web): https://joric.github.io/maptools/regions
+* Remapping tools (Web): https://joric.github.io/maptools/remap helps retargeting markers for any crs
+* Region tools (Web): https://joric.github.io/maptools/regions helps converting pngs to geojson
 
 There are also standalone scripts you can use.
 
